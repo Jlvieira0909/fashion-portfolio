@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# originais das fotos (pesados demais para o repositorio)
+public/photos/
+
+# originais das fotos e do relatorio dentro dos projetos (o site usa as versoes leves)
+public/projetos/**/*.jpg
+public/projetos/**/*.jpeg
+public/projetos/**/*.JPG
+public/projetos/**/*.JPEG
+public/projetos/ethereal-wave/*ethereal.pdf

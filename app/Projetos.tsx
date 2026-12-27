@@ -27,6 +27,7 @@ export default function Projetos() {
   const abrir = (n: number) => {
     setI(n);
     janela.current?.showModal();
+    janela.current?.scrollTo(0, 0);
   };
 
   return (
@@ -42,14 +43,18 @@ export default function Projetos() {
               <img className={`${p.prendedor} ${p[`tipo${n % 3}`]}`} src={`/recortes/${prendedores[n % 3]}`} alt="" />
             </button>
             <div className={p.ficha}>
-              <p>Ficha {n + 1} de {projetos.length}, {item.ano}</p>
+              <p>{item.tipo}</p>
               <h3>{item.titulo}</h3>
-              <p className={p.texto}>{item.descricao}</p>
+              <p className={p.texto}>{item.resumo}</p>
               <dl>
                 <dt>Inspiração</dt>
                 <dd>{item.inspiracao}</dd>
-                <dt>Materiais</dt>
-                <dd>{item.materiais}</dd>
+                {item.materiais && (
+                  <>
+                    <dt>Materiais</dt>
+                    <dd>{item.materiais}</dd>
+                  </>
+                )}
               </dl>
               <button onClick={() => abrir(n)}>Ver o projeto</button>
             </div>
@@ -57,12 +62,31 @@ export default function Projetos() {
         ))}
       </ol>
 
-      <dialog ref={janela} className={s.janela} aria-label={atual.titulo}>
+      <dialog ref={janela} className={`${s.janela} ${sl.projeto}`} aria-label={atual.titulo}>
         <form method="dialog"><button>Fechar</button></form>
+        <div className={sl.topo}>
+          <div>
         <h2 className={sl.titulo}>{atual.titulo}</h2>
-        <p className={sl.texto}>{atual.descricao}</p>
+        <div className={sl.relato}>
+          {atual.texto.map((paragrafo) => (
+            <p key={paragrafo}>{paragrafo}</p>
+          ))}
+          {atual.link.endsWith(".pdf") ? (
+            <a href={atual.link} download>
+              Baixar o relatório (PDF, 17 MB)
+            </a>
+          ) : (
+            atual.link && (
+              <a href={atual.link} target="_blank" rel="noreferrer">
+                Ler o relatório
+              </a>
+            )
+          )}
+        </div>
+          </div>
         <Slider key={`slider-${i}`} nome={atual.titulo} slides={slides} />
-        <div className={s.abertura}>
+        </div>
+        <div className={sl.mesaArea}>
           <p><em>Arraste as fotos pela mesa e toque para ampliar.</em></p>
           <Mesa key={i} nome={atual.titulo} fotos={slides.map((slide) => slide.src)} />
         </div>

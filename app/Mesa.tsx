@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import s from "./page.module.css";
 
 const lugares = [
@@ -8,6 +8,13 @@ const lugares = [
   [50, 0, 5],
   [10, 48, 4],
   [52, 46, -5],
+];
+
+const emLinha = [
+  [1, 10],
+  [26, 4],
+  [51, 12],
+  [76, 6],
 ];
 
 export default function Mesa({
@@ -23,6 +30,17 @@ export default function Mesa({
   const [zoom, setZoom] = useState("");
   const toque = useRef({ x: 0, y: 0, moveu: false });
   const janela = useRef<HTMLDialogElement>(null);
+
+  useEffect(() => {
+    const tela = window.matchMedia("(min-width: 800px)");
+    const arrumar = () =>
+      setPecas(
+        (tela.matches ? emLinha : lugares).map(([x, y], i) => ({ x, y, z: i })),
+      );
+    arrumar();
+    tela.addEventListener("change", arrumar);
+    return () => tela.removeEventListener("change", arrumar);
+  }, []);
 
   return (
     <div className={s.mesa} data-mesa>
@@ -49,19 +67,18 @@ export default function Mesa({
             const dy = e.clientY - toque.current.y;
             if (!toque.current.moveu && Math.hypot(dx, dy) < 6) return;
             const area = e.currentTarget.parentElement!.getBoundingClientRect();
+            const peca = e.currentTarget;
+            const limiteX = 102 - (peca.offsetWidth / area.width) * 100;
+            const limiteY = 102 - (peca.offsetHeight / area.height) * 100;
             toque.current = { x: e.clientX, y: e.clientY, moveu: true };
             setPecas((l) =>
               l.map((p, n) =>
                 n === i
                   ? {
                       ...p,
-                      x: Math.min(
-                        60,
-                        Math.max(-5, p.x + (dx / area.width) * 100),
+                      x: Math.min(limiteX, Math.max(-2, p.x + (dx / area.width) * 100),
                       ),
-                      y: Math.min(
-                        60,
-                        Math.max(-5, p.y + (dy / area.height) * 100),
+                      y: Math.min(limiteY, Math.max(-2, p.y + (dy / area.height) * 100),
                       ),
                     }
                   : p,

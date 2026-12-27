@@ -1,19 +1,221 @@
 export type Projeto = {
   titulo: string;
-  ano: string;
-  descricao: string;
+  tipo: string;
+  resumo: string;
+  texto: string[];
   inspiracao: string;
   materiais: string;
+  link: string;
   capa: string;
   fotos: string[];
 };
 
-export const projetos: Projeto[] = Array.from({ length: 7 }, (_, i) => ({
-  titulo: `Projeto ${i + 1}`,
-  ano: "[ano]",
-  descricao: "[Conte em duas linhas o que é este projeto.]",
-  inspiracao: "[De onde veio a ideia]",
-  materiais: "[Tecidos e aviamentos]",
-  capa: "",
-  fotos: ["", "", "", ""],
-}));
+export const projetos: Projeto[] = [
+  {
+    titulo: "Ethereal Wave",
+    tipo: "Trabalho de conclusão de curso",
+    resumo:
+      "Coleção conceitual feminina que explora a conexão entre música, corpo e emoção.",
+    texto: [
+      "Coleção conceitual feminina inspirada no ethereal wave, subgênero da música alternativa associada à cena pós-punk, explora a conexão entre música, corpo e emoção. A partir de elementos como fluidez, transparência, sobreposição e textura, a proposta transforma sensações de sonho, melancolia e mistério em uma linguagem visual etérea e experimental. Voltada ao público feminino alternativo, gótico e underground, a coleção transforma o ato de vestir em uma experiência sensorial. Assim, a roupa deixa de apenas vestir o corpo e passa a funcionar como uma representação física de ouvir o ethereal wave.",
+    ],
+    inspiracao:
+      "Ethereal wave, subgênero da música alternativa associado à cena pós-punk",
+    materiais: "",
+    link: "/projetos/ethereal-wave/relatorio-ethereal-wave.pdf",
+    capa: "/projetos/ethereal-wave/01.webp",
+    fotos: [
+      "/projetos/ethereal-wave/01.webp",
+      "/projetos/ethereal-wave/02.webp",
+      "/projetos/ethereal-wave/03.webp",
+      "/projetos/ethereal-wave/04.webp",
+      "/projetos/ethereal-wave/05.webp",
+      "/projetos/ethereal-wave/06.webp",
+      "/projetos/ethereal-wave/07.webp",
+      "/projetos/ethereal-wave/08.webp",
+      "/projetos/ethereal-wave/09.webp",
+      "/projetos/ethereal-wave/10.webp",
+      "/projetos/ethereal-wave/11.webp",
+      "/projetos/ethereal-wave/12.webp",
+      "/projetos/ethereal-wave/13.webp",
+      "/projetos/ethereal-wave/14.webp",
+      "/projetos/ethereal-wave/15.webp",
+      "/projetos/ethereal-wave/16.webp",
+      "/projetos/ethereal-wave/17.webp",
+      "/projetos/ethereal-wave/18.webp",
+      "/projetos/ethereal-wave/19.webp",
+      "/projetos/ethereal-wave/20.webp",
+      "/projetos/ethereal-wave/21.webp",
+      "/projetos/ethereal-wave/22.webp",
+      "/projetos/ethereal-wave/23.webp",
+      "/projetos/ethereal-wave/24.webp",
+      "/projetos/ethereal-wave/25.webp",
+      "/projetos/ethereal-wave/26.webp",
+      "/projetos/ethereal-wave/27.webp",
+      "/projetos/ethereal-wave/28.webp",
+      "/projetos/ethereal-wave/29.webp",
+      "/projetos/ethereal-wave/30.webp",
+      "/projetos/ethereal-wave/31.webp",
+    ],
+  },
+  {
+    titulo: "Croquis",
+    tipo: "Desenhos da coleção Ethereal Wave",
+    resumo:
+      "Os croquis foram desenvolvidos com foco no público feminino de estética alternativa, gótica e underground, buscando transmitir a atmosfera etérea, melancólica e misteriosa do gênero musical Ethereal Wave.",
+    texto: [
+      "Os croquis foram desenvolvidos com foco no público feminino de estética alternativa, gótica e underground, buscando transmitir a atmosfera etérea, melancólica e misteriosa do gênero musical Ethereal Wave. Para isso, foram explorados elementos como fluidez, transparência, sobreposições e diferentes texturas, traduzindo as características sonoras e visuais do gênero em elementos físicos do vestuário. As modelagens e silhuetas apresentaram volumes, formas e construções diferenciadas, contribuindo para a expressão do conceito da coleção. Todos os looks foram elaborados mantendo uma unidade estética e uma linguagem visual coerente com as referências propostas.",
+    ],
+    inspiracao: "O gênero musical Ethereal Wave",
+    materiais: "",
+    link: "",
+    capa: "/projetos/croquis/04.webp",
+    fotos: [
+      "/projetos/croquis/01.webp",
+      "/projetos/croquis/02.webp",
+      "/projetos/croquis/03.webp",
+      "/projetos/croquis/04.webp",
+      "/projetos/croquis/05.webp",
+      "/projetos/croquis/06.webp",
+      "/projetos/croquis/07.webp",
+      "/projetos/croquis/08.webp",
+      "/projetos/croquis/09.webp",
+      "/projetos/croquis/10.webp",
+    ],
+  },
+  {
+    titulo: "Fashion Revolution",
+    tipo: "Projeto acadêmico em equipe",
+    resumo:
+      "Projeto acadêmico em equipe desenvolvido para a Semana de Fashion Revolution, com foco no reaproveitamento de materiais e na criação de peças a partir de jeans destinados ao descarte e retalhos.",
+    texto: [
+      "Projeto acadêmico em equipe desenvolvido para a Semana de Fashion Revolution, com foco no reaproveitamento de materiais e na criação de peças a partir de jeans destinados ao descarte e retalhos. A equipe foi dividida em duplas, sendo responsável pelo desenvolvimento de uma jaqueta e uma saia. O processo envolveu pesquisa de referências, elaboração de esboços, planejamento da execução, medição da modelo e desenvolvimento dos moldes em papel seda e papel kraft. Para a confecção, foram realizados o corte dos jeans, a seleção e separação de bolsos, cós e etiquetas e, posteriormente, diferentes combinações dos elementos para definir a composição final das peças, valorizando o reuso e a transformação do material.",
+    ],
+    inspiracao: "Reaproveitamento de materiais",
+    materiais: "Jeans destinados ao descarte e retalhos",
+    link: "",
+    capa: "/projetos/fashion-revolution/12.webp",
+    fotos: [
+      "/projetos/fashion-revolution/04.webp",
+      "/projetos/fashion-revolution/19.webp",
+      "/projetos/fashion-revolution/11.webp",
+      "/projetos/fashion-revolution/12.webp",
+      "/projetos/fashion-revolution/13.webp",
+      "/projetos/fashion-revolution/14.webp",
+      "/projetos/fashion-revolution/15.webp",
+      "/projetos/fashion-revolution/16.webp",
+      "/projetos/fashion-revolution/01.webp",
+      "/projetos/fashion-revolution/03.webp",
+      "/projetos/fashion-revolution/21.webp",
+      "/projetos/fashion-revolution/02.webp",
+      "/projetos/fashion-revolution/17.webp",
+      "/projetos/fashion-revolution/20.webp",
+    ],
+  },
+  {
+    titulo: "Sentindo Feminino",
+    tipo: "Revista e editorial, em equipe",
+    resumo:
+      "Projeto integrador acadêmico em equipe que resultou na criação de um editorial e de uma revista, tendo como conceito central as diversas faces de ser mulher.",
+    texto: [
+      "Projeto integrador acadêmico em equipe que resultou na criação de um editorial e de uma revista, tendo como conceito central as diversas faces de ser mulher. A proposta foi construída de maneira simbólica e aprofundada, explorando diferentes sentimentos, fragmentos, histórias, acontecimentos, dores e experiências que fazem parte da vivência feminina. A partir de pesquisas e desenvolvimento conceitual, o projeto buscou traduzir visualmente a complexidade e a multiplicidade dessas experiências, utilizando a linguagem editorial para criar uma narrativa que representasse as diferentes formas de existir, sentir e se expressar enquanto mulher.",
+    ],
+    inspiracao: "As diversas faces de ser mulher",
+    materiais: "",
+    link: "",
+    capa: "/projetos/sentindo-feminino/01.webp",
+    fotos: [
+      "/projetos/sentindo-feminino/01.webp",
+      "/projetos/sentindo-feminino/02.webp",
+      "/projetos/sentindo-feminino/03.webp",
+      "/projetos/sentindo-feminino/04.webp",
+      "/projetos/sentindo-feminino/05.webp",
+      "/projetos/sentindo-feminino/06.webp",
+      "/projetos/sentindo-feminino/07.webp",
+      "/projetos/sentindo-feminino/08.webp",
+      "/projetos/sentindo-feminino/09.webp",
+      "/projetos/sentindo-feminino/10.webp",
+      "/projetos/sentindo-feminino/11.webp",
+    ],
+  },
+  {
+    titulo: "Projeto Barbie",
+    tipo: "John John e Barbie, em equipe",
+    resumo:
+      "Projeto acadêmico em equipe, desenvolvido no Projeto Integrador das disciplinas, a partir da união de referências da marca John John com o universo do filme Barbie (2023).",
+    texto: [
+      "Projeto acadêmico em equipe, desenvolvido no Projeto Integrador das disciplinas, a partir da união de referências da marca John John com o universo do filme Barbie (2023). A coleção, composta por 10 looks, teve como inspiração a cena da festa da Barbie, explorando a ideia de uma noite de festas em Barbieland. A proposta buscou desenvolver peças para eventos que equilibrassem estética, conforto e praticidade, permitindo liberdade de movimento para atividades como a dança. Durante o projeto foram realizadas pesquisas de referências, construção do conceito, desenvolvimento da coleção e acompanhamento das etapas de criação e execução.",
+    ],
+    inspiracao: "A cena da festa do filme Barbie (2023)",
+    materiais: "",
+    link: "",
+    capa: "/projetos/projeto-barbie/01.webp",
+    fotos: [
+      "/projetos/projeto-barbie/01.webp",
+      "/projetos/projeto-barbie/02.webp",
+      "/projetos/projeto-barbie/03.webp",
+      "/projetos/projeto-barbie/04.webp",
+      "/projetos/projeto-barbie/05.webp",
+      "/projetos/projeto-barbie/06.webp",
+      "/projetos/projeto-barbie/07.webp",
+      "/projetos/projeto-barbie/08.webp",
+    ],
+  },
+  {
+    titulo: "Brasil Distópico",
+    tipo: "Desfile da turma, individual",
+    resumo:
+      "Projeto integrador acadêmico individual desenvolvido para o desfile da turma, tendo como conceito central um Brasil distópico.",
+    texto: [
+      "Projeto integrador acadêmico individual desenvolvido para o desfile da turma, tendo como conceito central um Brasil distópico.",
+      "A proposta consistiu na criação e desenvolvimento de um look autoral que explorasse a relação entre um futuro distópico, a transformação da sociedade e a natureza. A partir de uma visão futurista do Brasil, o projeto buscou traduzir visualmente contrastes entre tecnologia, modernidade, degradação ambiental e elementos naturais.",
+      "O desenvolvimento do look envolveu a interpretação do tema, experimentação estética e construção de uma identidade visual que representasse esse possível cenário futurista, explorando formas, materiais, texturas e silhuetas contemporâneas.",
+    ],
+    inspiracao: "Um Brasil distópico: futuro, sociedade e natureza",
+    materiais: "",
+    link: "",
+    capa: "/projetos/brasil-distopico/08.webp",
+    fotos: [
+      "/projetos/brasil-distopico/01.webp",
+      "/projetos/brasil-distopico/03.webp",
+      "/projetos/brasil-distopico/02.webp",
+      "/projetos/brasil-distopico/04.webp",
+      "/projetos/brasil-distopico/05.webp",
+      "/projetos/brasil-distopico/06.webp",
+      "/projetos/brasil-distopico/07.webp",
+      "/projetos/brasil-distopico/08.webp",
+      "/projetos/brasil-distopico/09.webp",
+      "/projetos/brasil-distopico/10.webp",
+    ],
+  },
+  {
+    titulo: "Aulas Fotográficas",
+    tipo: "Disciplina de Fotografia",
+    resumo:
+      "Conjunto de exercícios práticos desenvolvidos durante as aulas de Fotografia, explorando diferentes técnicas, linguagens e possibilidades de expressão visual.",
+    texto: [
+      "Conjunto de exercícios práticos desenvolvidos durante as aulas de Fotografia, explorando diferentes técnicas, linguagens e possibilidades de expressão visual.",
+      "As atividades envolveram uma releitura fotográfica de uma obra de Caravaggio, explorando o uso dramático da luz e sombra, composição e referências à pintura clássica. Também foram realizados experimentos com a técnica de Light Painting, utilizando a luz como elemento de construção da imagem.",
+      "O projeto contemplou ainda fotografias de objetos e composições de natureza-morta, incluindo uma garrafa de soju, frutas e joias, trabalhando enquadramento, iluminação, textura e valorização estética dos elementos. Além disso, foram desenvolvidos estudos de retratos, explorando expressão, pose, luz e composição.",
+      "As experimentações proporcionaram o contato com diferentes abordagens fotográficas, desenvolvendo o olhar artístico, a percepção visual e o domínio da iluminação como ferramenta narrativa e estética.",
+    ],
+    inspiracao: "Caravaggio, light painting, natureza-morta e retrato",
+    materiais: "",
+    link: "",
+    capa: "/projetos/aulas-fotograficas/13.webp",
+    fotos: [
+      "/projetos/aulas-fotograficas/01.webp",
+      "/projetos/aulas-fotograficas/02.webp",
+      "/projetos/aulas-fotograficas/03.webp",
+      "/projetos/aulas-fotograficas/04.webp",
+      "/projetos/aulas-fotograficas/05.webp",
+      "/projetos/aulas-fotograficas/06.webp",
+      "/projetos/aulas-fotograficas/07.webp",
+      "/projetos/aulas-fotograficas/08.webp",
+      "/projetos/aulas-fotograficas/09.webp",
+      "/projetos/aulas-fotograficas/11.webp",
+      "/projetos/aulas-fotograficas/12.webp",
+      "/projetos/aulas-fotograficas/13.webp",
+    ],
+  },
+];
