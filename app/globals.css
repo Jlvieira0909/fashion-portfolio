@@ -1,12 +1,57 @@
-:root { --fundo: #191717; --tinta: #241f1c; --azul: #3b3835; }
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
-html { background: #191717 url("/recortes/fundo.jpg"); }
-body { background: var(--fundo); color: var(--tinta); font: 1.15rem/1.55 var(--texto), serif; }
-button, a { font: inherit; color: inherit; }
-button { cursor: pointer; }
-:focus-visible { outline: 3px solid var(--tinta); box-shadow: 0 0 0 6px #fff; }
-h2, h3 { font-family: var(--cursiva), cursive; font-weight: 400; color: var(--azul); line-height: 1.2; }
-h2 { font-size: clamp(3rem, 9vw, 5.5rem); }
-h3 { font-size: 2.4rem; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+:root {
+  --color-background: #191717;
+  --color-ink: #241f1c;
+  --color-heading: #3b3835;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
+}
+html {
+  background: #191717 url("/cutouts/background.jpg");
+}
+body {
+  background: var(--color-background);
+  color: var(--color-ink);
+  font:
+    1.15rem/1.55 var(--font-body),
+    serif;
+}
+button,
+a {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid var(--color-ink);
+  box-shadow: 0 0 0 6px #fff;
+}
+h2,
+h3 {
+  font-family: var(--font-script), cursive;
+  font-weight: 400;
+  color: var(--color-heading);
+  line-height: 1.2;
+}
+h2 {
+  font-size: clamp(3rem, 9vw, 5.5rem);
+}
+h3 {
+  font-size: 2.4rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}

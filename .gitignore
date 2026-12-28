@@ -40,12 +40,12 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# originais das fotos (pesados demais para o repositorio)
+# heavy original photos
 public/photos/
 
-# originais das fotos e do relatorio dentro dos projetos (o site usa as versoes leves)
-public/projetos/**/*.jpg
-public/projetos/**/*.jpeg
-public/projetos/**/*.JPG
-public/projetos/**/*.JPEG
-public/projetos/ethereal-wave/*ethereal.pdf
+# heavy originals inside the project folders (the site uses the light versions)
+public/projects/**/*.jpg
+public/projects/**/*.jpeg
+public/projects/**/*.JPG
+public/projects/**/*.JPEG
+public/projects/ethereal-wave/*ethereal.pdf

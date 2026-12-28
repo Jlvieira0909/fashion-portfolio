@@ -1,7 +1,7 @@
-.pagina {
+.page {
   overflow-x: clip;
-  background: url("/recortes/fundo.jpg");
-  color: var(--tinta);
+  background: url("/cutouts/background.jpg");
+  color: var(--color-ink);
 }
 .menu {
   position: sticky;
@@ -11,37 +11,37 @@
   justify-content: center;
   gap: 2.5rem;
   padding: 0.75rem;
-  background: linear-gradient(#f4f0e6d9, #f4f0e6d9), url("/recortes/papel.jpg");
+  background: linear-gradient(#f4f0e6d9, #f4f0e6d9), url("/cutouts/paper.jpg");
   box-shadow: 0 4px 12px #0008;
 }
 .menu a {
   text-decoration: none;
   padding: 0.5rem 0.25rem;
 }
-.sobre,
-.trabalhos {
+.about,
+.work {
   position: relative;
   width: min(100%, 76rem);
   margin: 0 auto;
   padding: 5rem 1.25rem;
 }
-.atelie {
+.hero {
   min-height: 100svh;
   display: grid;
   place-items: center;
   padding: 2rem 0.75rem;
 }
-.arranjo {
+.collage {
   position: relative;
   width: min(100%, 76rem);
   aspect-ratio: 3 / 5;
 }
-.obj {
+.cutout {
   position: absolute;
   pointer-events: none;
   filter: drop-shadow(0 10px 8px #0009);
 }
-.molde {
+.pattern {
   top: 0;
   left: 0;
   width: 86%;
@@ -49,18 +49,18 @@
   object-fit: cover;
   rotate: -4deg;
 }
-.retalho1 {
+.scrap {
   right: -4%;
   top: 8%;
   width: 52%;
   rotate: 9deg;
 }
-.renda1 {
+.lace {
   left: -22%;
   bottom: 2%;
   width: 80%;
 }
-.titulo {
+.headline {
   position: absolute;
   z-index: 2;
   left: 2%;
@@ -68,19 +68,19 @@
   top: 25%;
   padding: 3rem 0.5rem;
   text-align: center;
-  background: url("/recortes/rasgo.png") center / 100% 100%;
+  background: url("/cutouts/torn-paper.png") center / 100% 100%;
   filter: drop-shadow(0 16px 14px #000a);
   rotate: -1.5deg;
-  font-family: var(--maquina), monospace;
+  font-family: var(--font-typewriter), monospace;
   font-size: 0.85rem;
 }
-.titulo h1 {
+.headline h1 {
   font:
-    400 clamp(4.5rem, 19vw, 14rem)/1.15 var(--cursiva),
+    400 clamp(4.5rem, 19vw, 14rem)/1.15 var(--font-script),
     cursive;
   color: #3b3835;
 }
-.presa {
+.heroPhoto {
   position: absolute;
   z-index: 3;
   right: 3%;
@@ -91,87 +91,84 @@
   box-shadow: 0 14px 24px #000a;
   rotate: 5deg;
 }
-.presa img,
-.instantanea > img:last-child {
+.heroPhoto img {
   display: block;
   width: 100%;
   aspect-ratio: 3 / 4;
   object-fit: cover;
 }
-.alfinete1 {
+.pin {
   z-index: 4;
   right: 16%;
   bottom: 40%;
   width: 42%;
   rotate: -14deg;
 }
-.etiqueta {
+.heroTag {
   position: absolute;
   z-index: 3;
   left: 2%;
   bottom: 12%;
   padding: 1rem;
-  background: url("/recortes/linho.jpg");
+  background: url("/cutouts/linen.jpg");
   box-shadow: 0 8px 14px #000a;
   rotate: -7deg;
   font:
-    0.75rem/1.6 var(--maquina),
+    0.75rem/1.6 var(--font-typewriter),
     monospace;
 }
-
-.titulo {
+.headline {
   padding: 3.25rem 9%;
-  color: var(--tinta);
+  color: var(--color-ink);
 }
-.titulo h1 {
+.headline h1 {
   font-size: clamp(3.8rem, 16vw, 10rem);
   margin: 0.25rem 0;
 }
-.etiqueta {
+.heroTag {
   background: #f2eee4;
 }
-.laco {
+.ribbon {
   z-index: 4;
   width: 34%;
   left: -2%;
   top: 12%;
   rotate: -12deg;
 }
-.tesoura {
+.scissors {
   z-index: 4;
   width: 20%;
   left: 30%;
   bottom: -2%;
   rotate: 38deg;
 }
-.estrela1 {
+.star {
   z-index: 4;
   width: 3.5rem;
   right: 4%;
   top: 16%;
   rotate: 14deg;
 }
-
-.sobre {
+.about {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 2.5rem;
   align-items: center;
 }
-.moldura {
+.frame {
   position: relative;
   z-index: 1;
   justify-self: center;
   width: min(100%, 22rem);
   filter: drop-shadow(0 16px 16px #000a);
 }
-.aro {
+.frameImage {
   display: block;
   width: 100%;
   height: auto;
   position: relative;
 }
-.retrato {
+.portrait {
   position: absolute;
   z-index: 1;
   left: 13%;
@@ -182,194 +179,84 @@
   border-radius: 50% 50% 8% 8% / 28% 28% 5% 5%;
   filter: grayscale(1);
 }
-.perfil {
+.profile {
   position: relative;
   z-index: 2;
   padding: 3.5rem 1.75rem 2.5rem;
-  background: linear-gradient(#f4f0e6d9, #f4f0e6d9), url("/recortes/papel.jpg");
+  background: linear-gradient(#f4f0e6d9, #f4f0e6d9), url("/cutouts/paper.jpg");
   box-shadow: 0 18px 30px #000a;
   overflow-wrap: anywhere;
 }
-.perfil h2 {
+.profile h2 {
   font-size: clamp(3.5rem, 14vw, 5.5rem);
   margin-bottom: 1rem;
 }
-.perfil h3 {
+.profile h3 {
   margin-top: 1.75rem;
 }
-.perfil ul {
+.profile ul {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
   list-style: none;
   margin-top: 0.5rem;
 }
-.perfil li {
+.profile li {
   padding: 0.25rem 0.85rem;
   border: 1px dashed #5c544c;
 }
-.prendedor {
+.peg {
   z-index: 3;
   width: 6rem;
   top: -2.25rem;
   left: calc(50% - 3rem);
 }
-.canto {
+.laceCorner {
   width: min(60%, 24rem);
   left: 0;
   top: 0;
   opacity: 0.9;
 }
-.manequim {
+.mannequin {
   display: none;
 }
-
-.trabalhos h2 {
+.work h2 {
   position: relative;
   color: #f2eee4;
   text-align: center;
   margin-bottom: 3rem;
 }
-.pinceis {
+.brushes {
   width: 5rem;
   right: 4%;
   top: 1.5rem;
 }
-.espiral {
+.spiralRibbon {
   display: none;
 }
-.rolo {
+.ribbonRoll {
   width: 7rem;
   left: -2rem;
   top: 3rem;
   rotate: -20deg;
 }
-.clipe {
-  position: absolute;
-  z-index: 2;
-  top: -2rem;
-  right: 1rem;
-  width: 3rem;
-  mix-blend-mode: multiply;
-  rotate: 12deg;
-  pointer-events: none;
-}
-
-.trabalhos h2 {
+.work h2 {
   color: #fff;
   text-align: center;
   margin-bottom: 2rem;
 }
-.grade {
-  display: grid;
-  gap: 3rem;
-  list-style: none;
-}
-.cartao {
-  position: relative;
-  width: 100%;
-  display: grid;
-  text-align: left;
-  border: 0;
-  padding: 1rem;
-  background: linear-gradient(#f4f0e6d9, #f4f0e6d9), url("/recortes/papel.jpg");
-  box-shadow: 0 1rem 2rem #1d233366;
-  rotate: -1.5deg;
-  transition:
-    rotate 0.3s,
-    translate 0.3s;
-}
-.grade li:nth-child(even) .cartao {
-  rotate: 1.5deg;
-}
-.grade li .cartao:hover {
-  rotate: 0deg;
-  translate: 0 -8px;
-}
-.capa {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-}
-.cartao strong {
-  font:
-    400 2.8rem/1.3 var(--cursiva),
-    cursive;
-  color: #3b3835;
-}
-
-.janela {
-  margin: auto;
-  width: min(96vw, 70rem);
-  max-height: 92svh;
-  border: 0;
-  padding: 1rem;
-  background: linear-gradient(#f4f0e6d9, #f4f0e6d9), url("/recortes/papel.jpg");
-  color: var(--tinta);
-}
-.janela::backdrop {
-  background: #141a2bdd;
-}
-.janela form {
-  text-align: right;
-}
-.janela form button,
-.zoom button {
-  padding: 0.5rem 1.25rem;
-  border: 1px solid;
-  background: none;
-}
-.abertura {
-  display: grid;
-  gap: 1.5rem;
-  align-items: center;
-}
-.mesa {
-  position: relative;
-  aspect-ratio: 1;
-}
-.peca {
-  position: absolute;
-  width: 45%;
-  padding: 0.4rem 0.4rem 1.5rem;
-  border: 0;
-  background: #fff;
-  box-shadow: 0 6px 16px #0005;
-  touch-action: none;
-  cursor: grab;
-}
-.peca img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  pointer-events: none;
-}
-.zoom {
-  margin: auto;
-  border: 0;
-  padding: 0.75rem;
-  text-align: center;
-}
-.zoom img {
-  display: block;
-  max-width: 85vw;
-  max-height: 72svh;
-  margin-bottom: 0.5rem;
-}
-
-.contato {
+.contact {
   min-height: 100svh;
   display: grid;
   align-items: center;
   justify-items: center;
   padding: 5rem 1rem calc(2rem + env(safe-area-inset-bottom, 0px));
 }
-.correio {
+.mail {
   position: relative;
   width: min(100%, 34rem);
 }
-.carta {
+.letter {
   position: relative;
   z-index: 2;
   width: 84%;
@@ -379,20 +266,20 @@
   background: #f7f4ec;
   box-shadow: 0 -6px 24px #0006;
 }
-.carta h2 {
+.letter h2 {
   font-size: clamp(2.8rem, 11vw, 4.5rem);
   margin-bottom: 0.75rem;
 }
-.carta nav {
+.letter nav {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.5rem;
   margin: 1.25rem 0;
 }
-.carta a {
+.letter a {
   padding: 0.5rem 0.9rem;
-  background: var(--tinta);
+  background: var(--color-ink);
   color: #f7f4ec;
   text-decoration: none;
   font-size: 1rem;
@@ -410,7 +297,7 @@
   position: relative;
   z-index: 1;
 }
-.bolso {
+.envelopePocket {
   position: absolute;
   z-index: 3;
   top: 0;
@@ -425,113 +312,112 @@
     0 100%
   );
 }
-.tag {
+.mailTag {
   z-index: 4;
   width: 22%;
   right: -3%;
   top: -3rem;
   rotate: 14deg;
 }
-
 @media (min-width: 800px) {
-  .arranjo {
+  .collage {
     aspect-ratio: 16 / 9.5;
   }
-  .molde {
+  .pattern {
     width: 58%;
     height: 82%;
   }
-  .retalho1 {
+  .scrap {
     right: 4%;
     top: 0;
     width: 34%;
   }
-  .renda1 {
+  .lace {
     left: auto;
     right: -8%;
     bottom: -8%;
     width: 46%;
   }
-  .titulo {
+  .headline {
     left: 12%;
     right: 30%;
     top: 26%;
   }
-  .presa {
+  .heroPhoto {
     right: 5%;
     bottom: 7%;
     width: 24%;
   }
-  .alfinete1 {
+  .pin {
     right: 20%;
     bottom: 64%;
     width: 20%;
   }
-  .etiqueta {
+  .heroTag {
     left: 3%;
     bottom: 8%;
     font-size: 0.9rem;
   }
-  .laco {
+  .ribbon {
     width: 17%;
     left: 3%;
     top: 8%;
   }
-  .tesoura {
+  .scissors {
     width: 11%;
     left: 52%;
     bottom: 0;
   }
-  .sobre {
+  .about {
     grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
     gap: 3rem;
   }
-  .perfil {
+  .profile {
     padding: 4rem 3.5rem;
   }
-  .manequim {
+  .mannequin {
     display: block;
     width: 10rem;
     right: -7rem;
     bottom: 2rem;
   }
-  .pinceis {
+  .brushes {
     width: 9rem;
     right: 14%;
   }
-  .rolo {
+  .ribbonRoll {
     width: 13rem;
     left: 6%;
   }
-  .espiral {
+  .spiralRibbon {
     display: block;
     width: 7rem;
     right: -5rem;
     top: 45rem;
   }
-  .abertura {
-    grid-template-columns: 1fr 1.2fr;
-  }
 }
-.etiqueta {
+.heroTag {
   z-index: 5;
   white-space: nowrap;
 }
-.tesoura {
+.scissors {
   bottom: -6%;
 }
-.moldura {
+.frame {
   width: min(85%, 20rem);
 }
 @media (min-width: 800px) {
-  .tesoura {
+  .scissors {
     bottom: 0;
   }
-  .moldura {
+  .frame {
     width: 100%;
     max-width: 24rem;
   }
-  .manequim {
+  .mannequin {
     right: -4rem;
   }
+}
+.menu {
+  gap: clamp(1rem, 5vw, 2.5rem);
 }

@@ -1,0 +1,64 @@
+.slider {
+  position: relative;
+  margin: 1.5rem auto 2.5rem;
+  max-width: 40rem;
+  padding: 0.75rem 0.75rem 1rem;
+  background: #fbfaf7;
+  box-shadow: 0 14px 28px #0006;
+}
+.clip {
+  position: absolute;
+  z-index: 2;
+  width: 2.8rem;
+  top: -1.5rem;
+  right: 1.5rem;
+  rotate: 11deg;
+  filter: drop-shadow(0 4px 3px #0007);
+  pointer-events: none;
+}
+.track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.slide {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.slide img {
+  width: 100%;
+  height: min(46svh, 30rem);
+  object-fit: contain;
+  background: #ebe6da;
+}
+.slide figcaption {
+  padding: 0.75rem 1rem 0.25rem;
+  text-align: center;
+  font:
+    0.9rem/1.5 var(--font-typewriter),
+    monospace;
+  border-top: 1px dashed #5c544c;
+}
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.75rem;
+  font:
+    0.85rem var(--font-typewriter),
+    monospace;
+}
+.controls button {
+  padding: 0.6rem 1rem;
+  border: 0;
+  background: var(--color-ink);
+  color: #f4f1e8;
+}
+.controls button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}

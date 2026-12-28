@@ -2,16 +2,16 @@ import type { Metadata, Viewport } from "next";
 import { Courier_Prime, EB_Garamond, Pinyon_Script } from "next/font/google";
 import "./globals.css";
 
-const texto = EB_Garamond({ subsets: ["latin"], variable: "--texto" });
-const cursiva = Pinyon_Script({
+const bodyFont = EB_Garamond({ subsets: ["latin"], variable: "--font-body" });
+const scriptFont = Pinyon_Script({
   subsets: ["latin"],
   weight: "400",
-  variable: "--cursiva",
+  variable: "--font-script",
 });
-const maquina = Courier_Prime({
+const typewriterFont = Courier_Prime({
   subsets: ["latin"],
   weight: "400",
-  variable: "--maquina",
+  variable: "--font-typewriter",
 });
 
 export const viewport: Viewport = {
@@ -32,7 +32,7 @@ export default function RootLayout({
   return (
     <html
       lang="pt-BR"
-      className={`${texto.variable} ${cursiva.variable} ${maquina.variable}`}
+      className={`${bodyFont.variable} ${scriptFont.variable} ${typewriterFont.variable}`}
     >
       <body>{children}</body>
     </html>
